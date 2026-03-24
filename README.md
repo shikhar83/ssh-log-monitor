@@ -1,25 +1,93 @@
-# SSH Log Monitor
+# 🔐 SSH Log Monitoring Tool
 
-## 📌 Overview
-This project is a Bash-based SSH log monitoring tool that analyzes authentication logs and detects:
+## 🚀 Project Overview
 
-- Failed login attempts
-- Successful logins
-- IP addresses accessing the server
-- Potential brute-force attacks
+This project is a lightweight Bash-based monitoring tool designed to analyze SSH authentication logs and detect suspicious login activity on Linux servers.
+
+It helps system administrators and DevOps engineers quickly identify:
+
+* Unauthorized access attempts
+* Brute-force attacks
+* Suspicious IP activity
+
+---
 
 ## ⚙️ Features
-- Extracts failed SSH login attempts
-- Counts failed attempts per IP
-- Displays successful login activity
-- Identifies unique login IPs
 
-## 🛠️ Technologies Used
-- Bash scripting
-- Linux system logs (/var/log/auth.log)
+* 📊 Detects failed SSH login attempts
+* 🌐 Identifies source IP addresses
+* 🔢 Counts login attempts per IP
+* ✅ Tracks successful logins
+* ⚡ Lightweight and fast (no external dependencies)
 
-## 🚀 Usage
+---
 
-Make script executable:
+## 🛠️ Tech Stack
+
+* Bash Scripting
+* Linux (Ubuntu)
+* System Logs (`/var/log/auth.log`)
+
+---
+
+## 📌 How It Works
+
+The script scans SSH authentication logs and extracts:
+
+* Failed login attempts
+* Successful login records
+* IP addresses associated with each attempt
+
+It then aggregates data to highlight potential threats.
+
+---
+
+## ▶️ Usage
+
+### Make executable:
+
 ```bash
 chmod +x monitor.sh
+```
+
+### Run:
+
+```bash
+sudo ./monitor.sh
+```
+
+---
+
+## 📊 Example Output
+
+* List of failed login attempts
+* Successful login records
+* IP-wise login summary
+
+---
+
+## 🔐 Real-World Use Case
+
+This tool can be used in:
+
+* Linux server monitoring
+* Security auditing
+* DevOps environments
+* Incident investigation
+
+---
+
+## 🚧 Future Improvements
+
+* 🚫 Auto-block suspicious IPs
+* 📧 Email alerts
+* 📈 Dashboard integration (Grafana)
+* 🔁 Cron-based automation
+
+---
+
+## 💻 Author
+
+Shikhar Singh
+Aspiring DevOps Engineer | Linux | Automation | Support
+
